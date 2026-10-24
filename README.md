@@ -25,18 +25,18 @@ The project will be developed step by step, with installation guides, configurat
 | Security Framework | MITRE ATT&CK |
 
 ## Project Roadmap
-- [ ] Phase 1: Architecture and lab planning
-- [ ] Phase 2: Virtual machine and network setup
-- [ ] Phase 3: SIEM deployment and log collection
+- [x] Phase 1: Architecture and lab planning
+- [x] Phase 2: Virtual machine and network setup (in progress)
+- [x] Phase 3: SIEM deployment and log collection — **Wazuh installed**
 - [ ] Phase 4: Network monitoring and analysis
 - [ ] Phase 5: Threat detection and incident investigation
 - [ ] Phase 6: Documentation and portfolio presentation
 
+## Current Status
+**Status:** Wazuh SIEM successfully installed on Ubuntu server (192.168.45.128). Dashboard accessible. Next: verify dashboard, change admin password, deploy first agent.
+
 ## Documentation
 Detailed setup guides, configurations, detection rules, screenshots, and incident reports will be added as the project progresses.
-
-## Project Status
-**Status:** Planning and initial setup.
 
 ## Disclaimer
 All security testing will be performed in an isolated, authorized lab environment for educational purposes.
