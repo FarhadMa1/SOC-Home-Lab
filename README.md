@@ -1,42 +1,56 @@
 # SOC Home Lab
 
+**Hands-on blue-team portfolio project** demonstrating practical experience with SIEM deployment, endpoint telemetry, detection engineering, and incident investigation.
+
 ## Overview
-This repository documents the development of a personal Security Operations Center (SOC) home lab, designed to build hands-on experience in security monitoring, threat detection, log analysis, network security, and incident response.
+Isolated home SOC lab built to practice the core workflows of a Security Operations Center analyst:
+- Log collection and correlation
+- Threat detection and hunting
+- Investigation and reporting
+- MITRE ATT&CK mapping
 
-The project will be developed step by step, with installation guides, configurations, detection rules, screenshots, and documented security investigations.
+## Technology Stack
+| Category              | Tools                              |
+|-----------------------|------------------------------------|
+| Virtualization        | VirtualBox / VMware                |
+| SIEM / XDR            | Wazuh                              |
+| Endpoint Telemetry    | Sysmon + Wazuh Agent               |
+| Operating Systems     | Windows 11, Ubuntu, Kali Linux     |
+| Framework             | MITRE ATT&CK                       |
 
-## Project Objectives
-- Build an isolated virtual lab environment
-- Deploy and configure a SIEM platform
-- Collect and analyze Windows and Linux security logs
-- Monitor network traffic and investigate suspicious activity
-- Develop and test security detection rules
-- Simulate controlled security incidents
-- Document findings and incident response procedures
+## Project Status
+- **Wazuh SIEM** successfully installed and running (Ubuntu server @ 192.168.45.128)
+- Dashboard accessible
+- Next: agent deployment, Sysmon configuration, and detection scenarios
 
-## Planned Technology Stack
-| Category | Tools |
-| --- | --- |
-| Virtualization | VMware or VirtualBox |
-| SIEM | Wazuh |
-| Endpoint Monitoring | Sysmon, Wazuh Agent |
-| Network Analysis | Wireshark, Suricata |
-| Operating Systems | Windows, Ubuntu Linux, Kali Linux |
-| Security Framework | MITRE ATT&CK |
+## Repository Structure
+```
+SOC-Home-Lab/
+├── architecture/          # Lab design and network overview
+├── setup-guides/          # Step-by-step installation documentation
+├── detection-rules/       # Detection scenarios with MITRE mapping
+├── incident-reports/      # Investigation write-ups
+├── configurations/        # Config files and rules
+├── screenshots/           # Evidence (no sensitive data)
+└── README.md
+```
 
-## Project Roadmap
-- [x] Phase 1: Architecture and lab planning
-- [x] Phase 2: Virtual machine and network setup (in progress)
-- [x] Phase 3: SIEM deployment and log collection — **Wazuh installed**
-- [ ] Phase 4: Network monitoring and analysis
-- [ ] Phase 5: Threat detection and incident investigation
-- [ ] Phase 6: Documentation and portfolio presentation
+## Key Skills Demonstrated
+- SIEM deployment and configuration (Wazuh)
+- Endpoint monitoring and Sysmon telemetry
+- Detection engineering and custom rule concepts
+- Log analysis and threat hunting
+- Structured incident reporting
+- MITRE ATT&CK mapping
+- Documentation and portfolio presentation
 
-## Current Status
-**Status:** Wazuh SIEM successfully installed on Ubuntu server (192.168.45.128). Dashboard accessible. Next: verify dashboard, change admin password, deploy first agent.
-
-## Documentation
-Detailed setup guides, configurations, detection rules, screenshots, and incident reports will be added as the project progresses.
+## Detection Scenarios Included
+1. Local Group Discovery (T1069.001)
+2. Suspicious PowerShell Execution (T1059.001)
+3. SSH Brute Force (T1110)
 
 ## Disclaimer
-All security testing will be performed in an isolated, authorized lab environment for educational purposes.
+All activity is performed in an isolated lab environment for educational and defensive security practice only.
+
+---
+*Built as a hands-on portfolio project for SOC / blue-team roles.*
