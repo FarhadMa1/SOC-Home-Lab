@@ -1,56 +1,53 @@
 # SOC Home Lab
 
-**Hands-on blue-team portfolio project** demonstrating practical experience with SIEM deployment, endpoint telemetry, detection engineering, and incident investigation.
+A small isolated lab I use to practice SOC work with Wazuh.
 
-## Overview
-Isolated home SOC lab built to practice the core workflows of a Security Operations Center analyst:
-- Log collection and correlation
-- Threat detection and hunting
-- Investigation and reporting
-- MITRE ATT&CK mapping
+## Done
 
-## Technology Stack
-| Category              | Tools                              |
-|-----------------------|------------------------------------|
-| Virtualization        | VirtualBox / VMware                |
-| SIEM / XDR            | Wazuh                              |
-| Endpoint Telemetry    | Sysmon + Wazuh Agent               |
-| Operating Systems     | Windows 11, Ubuntu, Kali Linux     |
-| Framework             | MITRE ATT&CK                       |
+- Wazuh all-in-one (manager, indexer, and dashboard) is installed on an Ubuntu VM at 192.168.45.128
+- The dashboard works at https://192.168.45.128
+- Architecture notes are in `architecture/`
+- Setup guides for the Wazuh server and for installing agents are in `setup-guides/`
+- I have written three detection scenario drafts in `detection-rules/`:
+  - Local group discovery (T1069.001)
+  - Suspicious PowerShell (T1059.001)
+  - SSH brute force (T1110)
 
-## Project Status
-- **Wazuh SIEM** successfully installed and running (Ubuntu server @ 192.168.45.128)
-- Dashboard accessible
-- Next: agent deployment, Sysmon configuration, and detection scenarios
+  These are notes only. I have not run them in the lab yet.
 
-## Repository Structure
+## Planned / in progress
+
+- Install the Wazuh agent on a Windows machine
+- Install and configure Sysmon
+- Run the attack simulations, starting with local group discovery (T1069.001)
+- Add screenshots
+- Write an L1 incident report
+- Practice threat hunting in the Wazuh dashboard
+- Add config files
+
+## Lab layout
+
+The lab runs in virtual machines on an isolated network (example subnet 192.168.45.0/24).
+
+- Ubuntu server: Wazuh SIEM (done)
+- Windows 11: endpoint with Sysmon and a Wazuh agent (planned)
+- Ubuntu endpoint: extra Linux log source (planned)
+- Kali Linux: used to run simulations (planned)
+
+## Repo structure
+
 ```
 SOC-Home-Lab/
 ├── architecture/          # Lab design and network overview
-├── setup-guides/          # Step-by-step installation documentation
-├── detection-rules/       # Detection scenarios with MITRE mapping
-├── incident-reports/      # Investigation write-ups
-├── configurations/        # Config files and rules
-├── screenshots/           # Evidence (no sensitive data)
+├── setup-guides/          # Installation notes
+├── detection-rules/       # Detection scenario drafts
+├── attack-simulations/    # Not started yet
+├── incident-reports/      # Not started yet
+├── configurations/        # Not started yet
+├── screenshots/           # Not started yet
 └── README.md
 ```
 
-## Key Skills Demonstrated
-- SIEM deployment and configuration (Wazuh)
-- Endpoint monitoring and Sysmon telemetry
-- Detection engineering and custom rule concepts
-- Log analysis and threat hunting
-- Structured incident reporting
-- MITRE ATT&CK mapping
-- Documentation and portfolio presentation
-
-## Detection Scenarios Included
-1. Local Group Discovery (T1069.001)
-2. Suspicious PowerShell Execution (T1059.001)
-3. SSH Brute Force (T1110)
-
 ## Disclaimer
-All activity is performed in an isolated lab environment for educational and defensive security practice only.
 
----
-*Built as a hands-on portfolio project for SOC / blue-team roles.*
+All work is done in an isolated lab, for learning only.

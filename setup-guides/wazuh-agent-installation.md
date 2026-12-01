@@ -26,7 +26,7 @@ This guide covers deployment of the Wazuh agent on endpoints so they forward log
 Example silent install (adjust version and manager IP):
 
 ```cmd
-mmsiexec.exe /i wazuh-agent-4.9.0-1.msi /q WAZUH_MANAGER="192.168.45.128" WAZUH_REGISTRATION_SERVER="192.168.45.128"
+msiexec.exe /i wazuh-agent-4.9.0-1.msi /q WAZUH_MANAGER="192.168.45.128" WAZUH_REGISTRATION_SERVER="192.168.45.128"
 ```
 
 ### 2. Start the service
