@@ -37,6 +37,10 @@ Expected output: `active (running)` for all services.
 ## Next Steps
 
 1. Log in to the dashboard and verify the UI loads.
+
+   Screenshot: screenshots/01-wazuh-dashboard-login.png (to do)
+   Screenshot: screenshots/02-wazuh-overview.png (to do)
+
 2. Change the admin password.
 3. Deploy the first Wazuh agent (Windows or Linux endpoint).
 4. Confirm the agent appears as active in the dashboard.

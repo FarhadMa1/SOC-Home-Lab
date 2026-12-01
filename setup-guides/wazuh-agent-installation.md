@@ -17,28 +17,21 @@ This guide covers deployment of the Wazuh agent on endpoints so they forward log
 
 ## Windows Agent
 
-### 1. Download and install
+The full Windows walkthrough is in [windows-agent.md](windows-agent.md). That guide covers the port check, the dashboard deploy steps, the install command, and how to confirm the agent is Active.
+
+Short version:
 
 1. From the Wazuh dashboard go to **Agents** → **Deploy new agent**.
-2. Select **Windows** and copy the installation command, or download the MSI.
-3. On the Windows endpoint run the installer (as Administrator).
-
-Example silent install (adjust version and manager IP):
+2. Select **Windows** (MSI) and copy the install command.
+3. Run it in PowerShell as Administrator, then start the service:
 
 ```cmd
-msiexec.exe /i wazuh-agent-4.9.0-1.msi /q WAZUH_MANAGER="192.168.45.128" WAZUH_REGISTRATION_SERVER="192.168.45.128"
+NET START WazuhSvc
 ```
 
-### 2. Start the service
+4. Confirm the agent is **Active** in the dashboard.
 
-```cmd
-net start WazuhSvc
-```
-
-### 3. Verify
-
-- On the manager: `sudo /var/ossec/bin/agent_control -l`
-- In the dashboard: the agent should appear as **Active**.
+Screenshot: screenshots/03-agent-active.png (to do)
 
 ---
 
